@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/icon.png" alt="Elisabette" width="96" />
+
 # Elisabette
 
 *Lectura serena, notas y citas en un solo lugar.*
